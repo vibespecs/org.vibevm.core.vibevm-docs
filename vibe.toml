@@ -6,7 +6,7 @@
 name = "vibevm-docs"
 group = "org.vibevm.core"
 kind = "doc"
-version = "1.0.13"
+version = "1.0.16"
 epoch = 1
 format = "normal"
 authors = ["Oleg Chirukhin"]
@@ -106,7 +106,7 @@ title = "Glossary"
 [[navigation.chapter]]
 id = "getting-started"
 title = "Getting started"
-pages = ["start/what-vibevm-is", "start/index", "start/install-vibe", "start/first-project", "start/what-a-project-contains"]
+pages = ["start/what-vibevm-is", "start/index", "start/install-vibe", "start/first-project", "start/vibesdd-first-hour", "start/what-a-project-contains"]
 
 [[navigation.chapter]]
 id = "advanced-tutorial"
